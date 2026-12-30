@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GS PDF Studio — PDF &amp; image tools</title>
+    <meta
+      name="description"
+      content="Merge, split, compress, resize and convert PDFs and images in your browser. No uploads or sign-in required."
+    />
+    <meta name="theme-color" content="#6940ec" />
+    <link rel="icon" href="./logo.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./studio.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a href="#" class="brand"
+          ><img src="./logo.svg" width="37" height="37" alt="" />GS PDF
+          Studio</a
+        >
+        <nav>
+          <button id="help">How it works</button
+          ><button id="privacy">
+            <i data-icon="shield"></i><span>Privacy</span></button
+          ><button id="theme" aria-label="Toggle dark mode"></button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="home">
+        <section class="hero">
+          <div class="pitch">
+            <h1>All your PDF tools,<br /><em>in one place.</em></h1>
+            <p>Edit, convert and organize files right in your browser.</p>
+            <div class="row pick">
+              <button class="primary" id="choose">
+                <i data-icon="plus"></i>Choose files</button
+              ><span>or drop them here</span>
+            </div>
+          </div>
+          <img class="art" src="./studio.svg" alt="" fetchpriority="high" />
+        </section>
+        <section aria-label="Tool directory" id="directory">
+          <div class="toolbar">
+            <div id="filters" role="group" aria-label="Filter tools"></div>
+            <label class="search"
+              ><i data-icon="search"></i
+              ><input
+                type="search"
+                id="search"
+                placeholder="Search tools"
+                aria-label="Search tools"
+              /><kbd>/</kbd></label
+            >
+          </div>
+          <div id="catalog"></div>
+        </section>
+      </div>
+      <div id="work" hidden></div>
+      <noscript>Enable JavaScript to process files in this browser.</noscript>
+    </main>
+    <footer class="wrap">
+      <button id="security">
+        <i data-icon="shield"></i> Files stay on your device</button
+      ><span
+        >Created by
+        <a
+          href="https://github.com/mdsaifbarauni"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Md Saif Alam</a
+        ></span
+      >
+    </footer>
+    <dialog id="modal" aria-labelledby="dialogTitle">
+      <button class="icon close" aria-label="Close" id="close">
+        <i data-icon="x"></i>
+      </button>
+      <div id="dialogBody"></div>
+    </dialog>
+    <div id="overlay" hidden>Drop files to get started</div>
+    <div id="toast" role="alert" hidden></div>
+    <input type="file" id="files" hidden multiple />
+  </body>
+</html>

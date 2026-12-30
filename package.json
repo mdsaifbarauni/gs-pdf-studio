@@ -1,0 +1,22 @@
+{
+  "name": "gs-pdf-studio",
+  "version": "1.0.0",
+  "description": "A local-first PDF and image toolkit",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node assets.mjs",
+    "preview": "vite preview",
+    "test": "node --test checks.test.js"
+  },
+  "author": "Md Saif Alam",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "6.0.2",
+    "fflate": "0.8.4",
+    "lucide": "1.97.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "vite": "8.4.6"
+  },
+  "private": true
+}
